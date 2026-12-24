@@ -136,3 +136,7 @@ Unchanged: the network and demand (897 nodes, 8,320 links, 6 destination segment
 | Station parking prices | assumed | decaying in distance to Manhattan, $0.78–$6.26 |
 | α_S (LIRR) | calibrated | seats deployed by branch vs the timetable |
 | All flows | model output | not observations |
+
+## License
+
+Released under the NYU Non-Commercial Research License. See [LICENSE.md](LICENSE.md). For commercial licensing, contact the NYU Office of Industrial Liaison.
